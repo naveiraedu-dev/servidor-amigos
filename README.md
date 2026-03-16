@@ -1,0 +1,2 @@
+# servidor-amigos
+awdaswdaswdaswdsaw
